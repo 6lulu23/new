@@ -1,0 +1,97 @@
+<div class="userslist">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item active" aria-current="page">用户管理</li>
+            <li class="breadcrumb-item " aria-current="page">用户列表</li>
+        </ol>
+    </nav>
+    <div style="height:95%; overflow: auto; align-items: center; ">
+        <div>
+            <table class="table">
+                <thead>
+                    <tr style=" position: sticky; top: 0;background: white; z-index: 1;">
+                        <th scope="col">用户名</th>
+                        <th scope="col">头像</th>
+                        <th scope="col">操作</th>
+                    </tr>
+                </thead>
+
+                <tbody id="lists">
+                </tbody>
+
+
+            </table>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="editmodal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">编辑用户</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="editForm">
+                        <div class="form-group">
+                            <label for="username">用户名</label>
+                            <input type="text" class="form-control" id="username" required placeholder="username"
+                                autocomplete="username">
+                        </div>
+                        <div class="form-group">
+                            <label for="password">密码</label>
+                            <input type="password" class="form-control" id="password" required placeholder="Password"
+                                autocomplete="current-password">
+                        </div>
+                        <div class="form-check">
+
+                            <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault2"
+                                value="user" checked>
+                            <label class="form-check-label" for="flexRadioDefault2">
+                                普通用户
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="flexRadioDefault" id="flexRadioDefault1"
+                                value="admin">
+                            <label class="form-check-label" for="flexRadioDefault1">
+                                管理员
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <label for="introduction">个人简介</label>
+                            <textarea class="form-control" id="introduction" rows="3"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="photofile">上传头像</label>
+                            <input type="file" class="form-control" id="photofile">
+                        </div>
+
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                    <button type="button" class="btn btn-primary" id="save">保存</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="delmodal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">删除用户</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div>你确定要删除吗？</div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                    <button type="button" class="btn btn-primary" id="yesdel">确定</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

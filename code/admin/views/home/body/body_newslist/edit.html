@@ -1,0 +1,42 @@
+<div class="newsedit">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item active" aria-current="page">新闻管理</li>
+             <li class="breadcrumb-item  active" aria-current="page" ><a href id="dianji"  style="text-decoration: none;color: var(--bs-breadcrumb-item-active-color);" >新闻列表</a></li>
+            <li class="breadcrumb-item " aria-current="page" >编辑新闻</li>
+        </ol>
+    </nav>
+    <div style="height: 100% ; overflow: auto; ">
+        <form id="editnewform" style="padding-left: 1%; margin-right: 1%; height: 95% ; overflow: auto;">
+            <div class="mb-3">
+                <label for="title">标题</label>
+                <input style="width: 99%;" type="text" class="form-control" id="title" required placeholder="请输入标题">
+            </div>
+            <div class="mb-3">
+                <div>内容</div>
+                <div id="editor—wrapper" style="border: 1px solid #dee2e6;">
+                    <div id="toolbar-container"><!-- 工具栏 --></div>
+                    <div id="editor-container"><!-- 编辑器 --></div>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="gory">类别</label>
+                <select style="width: 99%;" class="form-select" id="gory">
+                    <option value="最新动态">最新动态</option>
+                    <option value="典型案例">典型案例</option>
+                    <option value="通知公告">通知公告</option>
+                </select>
+            </div>
+
+
+            <div class="mb-3">
+                <label for="outphotos">封面图片</label>
+                <input style="width: 99%;" type="file" class="form-control" id="outphotos">
+            </div>
+            <button type="submit" class="btn btn-primary">更新</button>
+
+
+        </form>
+    </div>
+</div>

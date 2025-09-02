@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <link rel="stylesheet" href="/code/admin/lib/css/bootstrap.css">
+    <link rel="stylesheet" href="index.css">
+    <link href="https://unpkg.com/@wangeditor/editor@latest/dist/css/style.css" rel="stylesheet" />
+    <script src="/code/admin/lib/js/bootstrap.bundle.js"></script>
+    <script src="https://unpkg.com/@wangeditor/editor@latest/dist/index.js"></script>
+    <script src="/code/admin/lib/js/echarts.js"></script>
+
+    <style>
+        #editor—wrapper {
+            border: 1px solid #ccc;
+            z-index: 100;
+            /* 按需定义 */
+        }
+
+        #toolbar-container {
+            border-bottom: 1px solid #ccc;
+        }
+
+        #editor-container {
+            height: 500px;
+
+        }
+
+        #editor-container svg {
+            display: none;
+
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="main">
+        <div class="top">
+
+        </div>
+
+        <div class="box">
+            <div class="container-fluid">
+                <div class="row" id="he">
+                    <div class="col-2 sidemenu">
+
+                    </div>
+                    <div class="col-10 home_body">
+                        <div id="body_border">
+                            <div id="border_box">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="/code/admin/views/home/index.js" type="module"></script>
+
+    </script>
+</body>
+
+</html>

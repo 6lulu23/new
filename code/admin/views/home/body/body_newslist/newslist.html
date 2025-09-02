@@ -1,0 +1,70 @@
+<div class="newslist">
+    <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item active" aria-current="page">新闻管理</li>
+            <li class="breadcrumb-item " aria-current="page">新闻列表</li>
+        </ol>
+    </nav>
+    <div style="height: 95% ; overflow:auto; " id="listbox">
+        <table class="table">
+            <thead>
+                <tr style=" position: sticky; top: 0;background: white; z-index: 1;">
+                    <th scope="col">标题</th>
+                    <th scope="col">分类</th>
+                    <th scope="col" style="display:flex; justify-content: center; ">操作</th>
+                </tr>
+            </thead>
+
+
+            <tbody id="lists">
+
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal fade" id="previewmodal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">编辑用户</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="addnewform" style="padding-left: 1%;  padding-right: 1%; height: 95% ; overflow: auto;">
+                        <div class="mb-3">
+                            <div id="titles"></div>
+
+
+                        </div>
+                        <div class="mb-3">
+                            <div id="contents"></div>
+
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="delmodal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">删除新闻</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div>你确定要删除吗？</div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                    <button type="button" class="btn btn-primary" id="yesdel">确定</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
